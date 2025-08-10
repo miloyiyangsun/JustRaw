@@ -1,13 +1,13 @@
 # JustRaw 📸
 
-> iPhone 13 mini 专业 RAW 相机应用 - 绕过苹果计算摄影
+> 非Pro用户的专业 RAW 相机应用 - 绕过苹果计算摄影
 
 [![iOS](https://img.shields.io/badge/iOS-18.0+-blue.svg)](https://developer.apple.com/ios/)
 [![Swift](https://img.shields.io/badge/Swift-5.0+-orange.svg)](https://swift.org/)
 [![SwiftUI](https://img.shields.io/badge/SwiftUI-5.0+-green.svg)](https://developer.apple.com/swiftui/)
 [![Xcode](https://img.shields.io/badge/Xcode-16.0+-blue.svg)](https://developer.apple.com/xcode/)
 
-JustRaw 是专为 iPhone 13 mini 设计的专业相机应用，能够直接拍摄**真正的 RAW/DNG 格式照片**，完全绕过苹果的计算摄影算法（SmartHDR、Deep Fusion），为您提供未经处理的原始图像数据。
+JustRaw 是专为**非Pro iPhone用户**设计的专业相机应用，能够直接拍摄**真正的 RAW/DNG 格式照片**，完全绕过苹果的计算摄影算法（SmartHDR、Deep Fusion），为您提供未经处理的原始图像数据。让普通iPhone用户也能享受专业级RAW摄影体验。
 
 ## ✨ 核心功能
 
@@ -39,11 +39,13 @@ JustRaw 是专为 iPhone 13 mini 设计的专业相机应用，能够直接拍�
 
 ## 📱 设备兼容性
 
-**主要目标设备**：iPhone 13 mini
-- 本应用完全按照 iPhone 13 mini 的规格和硬件特性开发
-- 针对该设备的相机传感器和处理能力进行了专门优化
-- **其他设备兼容性**：暂时不确定能否完美适配其他 iPhone 型号，但欢迎测试
-- 未来版本将增加更多设备的适配支持
+**目标用户**：非Pro iPhone用户
+- 专为普通iPhone用户提供专业级RAW拍摄能力
+- **当前测试设备**：iPhone 13 mini（完全兼容和优化）
+- **其他设备兼容性**：可能支持其他非Pro iPhone型号，但需要进一步测试验证
+- **未来规划**：将逐步适配更多非Pro iPhone机型，让更多用户享受RAW摄影
+
+**技术说明**：虽然非Pro机型不支持Apple ProRAW，但可通过AVFoundation API拍摄传统DNG RAW文件，这正是JustRaw的核心价值。
 
 ## 🚀 即将推出的功能
 
@@ -93,9 +95,9 @@ JustRaw/
 
 ### 系统要求
 - **iOS 18.0+**
-- **iPhone 13 mini**（专门优化的目标设备）
-- **Xcode 16.0+**
-- **Swift 5.0+**
+- **非Pro iPhone机型**（当前在iPhone 13 mini上完全测试）
+- **Xcode 16.0+**（开发需要）
+- **Swift 5.0+**（开发需要）
 
 ### 安装步骤
 
@@ -166,15 +168,18 @@ xcodebuild -project JustRaw.xcodeproj -scheme JustRaw -archivePath ./build/JustR
 - 完善的错误处理
 - 线程安全操作
 
-## 🎯 设备优化
+## 🎯 技术特色
 
-**主要目标设备**：iPhone 13 mini
+**为非Pro用户而生**：
 - 原生 DNG RAW 支持（非 ProRAW）
-- 优化的相机配置
-- 4032×3024 传感器分辨率处理
+- 专业级相机配置和控制
+- 全传感器分辨率处理能力
 - 内存高效的处理管道
 
-**注意**：虽然 iPhone 13 mini 本身不支持苹果 ProRAW（仅限 Pro 机型），但它可以通过第三方应用使用 AVFoundation API 拍摄传统 DNG RAW 文件。这正是 JustRaw 要解决的核心技术挑战。
+**当前优化基础**：iPhone 13 mini（4032×3024 传感器分辨率）
+- **扩展计划**：后续版本将适配更多非Pro iPhone机型
+
+**技术创新**：突破Apple的限制，让非Pro机型用户通过AVFoundation API享受传统DNG RAW拍摄能力，无需购买昂贵的Pro机型。
 
 ## 📊 功能路线图
 
@@ -195,6 +200,7 @@ xcodebuild -project JustRaw.xcodeproj -scheme JustRaw -archivePath ./build/JustR
 - [ ] 自定义白平衡
 - [ ] 连拍模式
 - [ ] HEIF 格式支持
+- [ ] 更多非Pro iPhone机型适配
 
 ## 🤝 贡献
 
@@ -228,4 +234,4 @@ xcodebuild -project JustRaw.xcodeproj -scheme JustRaw -archivePath ./build/JustR
 
 ---
 
-**说明**：本应用专为需要未经处理的真实图像数据的摄影师设计，完全绕过苹果的计算摄影增强。非常适合偏好手动后期处理控制而非自动优化的用户。
+**说明**：本应用专为使用非Pro iPhone但需要专业RAW拍摄能力的用户设计。完全绕过苹果的计算摄影增强，提供未经处理的真实图像数据。让普通iPhone用户也能享受专业级摄影控制，无需购买昂贵的Pro机型。

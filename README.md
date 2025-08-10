@@ -37,6 +37,11 @@ JustRaw 是专为**非Pro iPhone用户**设计的专业相机应用，能够直�
 - 现代化 SwiftUI 界面
 - 针对最新 iPhone 硬件优化
 
+### 🔧 **锁屏快速启动**
+- **锁屏控件**：在锁屏左下角添加JustRaw快捷按钮（替换闪光灯位置）
+- **一键拍摄**：直接从锁屏启动应用，无需解锁进入相机
+- **iOS 18专属**：基于最新ControlWidget API实现
+
 ## 📱 设备兼容性
 
 **目标用户**：非Pro iPhone用户
@@ -189,6 +194,7 @@ xcodebuild -project JustRaw.xcodeproj -scheme JustRaw -archivePath ./build/JustR
 - [x] 全局测光系统
 - [x] 最大 JPEG 质量输出
 - [x] iOS 18 兼容性
+- [x] 锁屏快速启动控件
 - [ ] 相册预览配置文件优化
 - [ ] 长按对焦锁定
 - [ ] 滑动曝光调整
